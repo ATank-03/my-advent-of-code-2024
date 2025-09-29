@@ -1,3 +1,3 @@
-# My Advent of Code (2024)
+# my-advent-of-code-2024
 
-Mainly making this in PHP. Also planning to try in different languages after, maybe
+A collection of advent of code challenges, currently only made in php. might try to make it in other languages as well later
